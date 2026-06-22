@@ -1,0 +1,46 @@
+[
+  {
+    "id": "c_1781452863168",
+    "name": "MAHESH  PATIL",
+    "dematId": "C31001",
+    "portfolio": {
+      "cash": 950830,
+      "holdings": {
+        "MRCAGRO": {
+          "stockSymbol": "MRCAGRO",
+          "stockName": "MRC Agrotech Limited",
+          "quantity": 1000,
+          "averageBuyPrice": 34.87
+        },
+        "ADISHAKTI": {
+          "stockSymbol": "ADISHAKTI",
+          "stockName": "Adishakti Loha and Holdings Ltd",
+          "quantity": 1000,
+          "averageBuyPrice": 14.3
+        }
+      },
+      "transactions": [
+        {
+          "id": "tx_1781861439191",
+          "stockSymbol": "ADISHAKTI",
+          "stockName": "Adishakti Loha and Holdings Ltd",
+          "type": "BUY",
+          "quantity": 1000,
+          "price": 14.3,
+          "timestamp": "15:00:39",
+          "date": "2026-06-19"
+        },
+        {
+          "id": "tx_1781452881013",
+          "stockSymbol": "MRCAGRO",
+          "stockName": "MRC Agrotech Limited",
+          "type": "BUY",
+          "quantity": 1000,
+          "price": 34.87,
+          "timestamp": "14:38:59",
+          "date": "2026-06-02"
+        }
+      ]
+    }
+  }
+]

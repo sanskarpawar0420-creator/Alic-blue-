@@ -1,0 +1,6 @@
+{
+  "name": "ALICE BLUE",
+  "description": "An interactive share market simulated trading platform with visual stock charts, real-time portfolio tracking, transaction histories, and a secure server-side Gemini-powered AI Stock Analyst.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
